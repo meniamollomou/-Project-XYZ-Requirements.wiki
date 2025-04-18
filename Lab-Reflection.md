@@ -1,0 +1,3 @@
+1. I learned that GitHub is really helpful for working on requirements together. Using issues to describe the functionalities made it easier to organize tasks and see what needs to be done. The wiki is also perfect for writing and sharing the requirements clearly with everyone.
+
+2. At first, it was a bit confusing to use all the features like Wiki, Issues, and Projects. It took some time to figure out, and I even asked the teacher to clarify how to link everything. Also, writing in Markdown was new to me. But after some practice, it got easier. In conclusion, I rarely use GitHub. I think that's what makes it confusing at first.
